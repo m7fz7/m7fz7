@@ -25,7 +25,3 @@ Welcome to my GitHub profile!
 [<img src="https://img.shields.io/badge/postman-%23323330.svg?&style=for-the-badge&logo=postman&logoColor=%23FF6C37&color=313842" />](https://www.postman.com/)
 [<img src="https://img.shields.io/badge/mongodb-%23323330.svg?&style=for-the-badge&logo=mongodb&logoColor=%2347A248&color=313842" />](https://www.mongodb.com/)
 [<img src="https://img.shields.io/badge/sql-%23323330.svg?&style=for-the-badge&logo=mysql&logoColor=%234479A1&color=313842" />](https://www.mysql.com/)
-
-## 📈 GitHub Stats
-
-![Zyprus's GitHub stats](https://github-readme-stats.vercel.app/api?username=m7fz7&show_icons=true&theme=tokyonight)
